@@ -1,0 +1,863 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Magazine Chrono24 - Actualités Horlogères</title>
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <!-- Font Awesome pour les icônes -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+</head>
+
+<body>
+  <!-- Navigation -->
+  <!-- Navigation -->
+  <!-- Top App Banner -->
+  <div class="top-banner">
+    Connaissez-vous déjà l'application Chrono24 ?
+    <a href="#">Découvrez-la ici !</a>
+  </div>
+
+  <!-- Nouveau Header Aligné comme sur Chrono24 -->
+  <header class="chrono-header">
+    <div class="container d-flex justify-content-between align-items-center py-15">
+      <!-- Logo -->
+      <div class="logo">
+        <strong>CHRONO24</strong>
+      </div>
+
+      <!-- Barre de recherche -->
+      <div class="search-bar">
+        <input type="text" placeholder="Rechercher parmi 576 272 montres" />
+        <i class="fas fa-search"></i>
+      </div>
+
+      <!-- Connexion -->
+      <div class="auth-link">
+        <i class="fas fa-user"></i> Se connecter ou s'inscrire
+      </div>
+    </div>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#chronoNav"
+      aria-controls="chronoNav" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <!-- Barre de navigation principale -->
+    <!-- Barre de navigation principale -->
+    <nav class="chrono-nav navbar navbar-expand-lg bg-white border-top">
+      <div class="container">
+        <ul class="navbar-nav mx-auto d-flex flex-row">
+          <!-- Acheter une montre -->
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle px-3" href="#" id="acheterDropdown" role="button"
+              data-bs-toggle="dropdown" aria-expanded="false">
+              Acheter une montre
+            </a>
+            <ul class="dropdown-menu" aria-labelledby="acheterDropdown">
+              <li><a class="dropdown-item" href="#">Marque</a></li>
+              <li>
+                <a class="dropdown-item" href="#">Catégories</a>
+              </li>
+              <li><a class="dropdown-item" href="#">Services</a></li>
+            </ul>
+          </li>
+
+          <!-- Vendre une montre -->
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle px-3" href="#" id="vendreDropdown" role="button"
+              data-bs-toggle="dropdown" aria-expanded="false">
+              Vendre une montre
+            </a>
+            <ul class="dropdown-menu" aria-labelledby="vendreDropdown">
+              <li>
+                <a class="dropdown-item" href="#">En tant que particulier</a>
+              </li>
+              <li>
+                <a class="dropdown-item" href="#">En tant que professionnel</a>
+              </li>
+            </ul>
+          </li>
+
+          <!-- Magazine -->
+          <li class="nav-item">
+            <a class="nav-link px-3" href="#">Magazine</a>
+          </li>
+
+          <!-- Watch Collection -->
+          <li class="nav-item">
+            <a class="nav-link px-3" href="#">Watch Collection</a>
+          </li>
+
+          <!-- ChronoPulse -->
+          <li class="nav-item">
+            <a class="nav-link px-3" href="#">ChronoPulse</a>
+          </li>
+
+          <!-- FAQ -->
+          <li class="nav-item">
+            <a class="nav-link px-3" href="#">FAQ</a>
+          </li>
+
+          <!-- Sécurité -->
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle px-3" href="#" id="securiteDropdown" role="button"
+              data-bs-toggle="dropdown" aria-expanded="false">
+              Sécurité
+            </a>
+            <ul class="dropdown-menu" aria-labelledby="securiteDropdown">
+              <a class="dropdown-item" href="#">Protection vendeur</a>
+          </li>
+        </ul>
+        </li>
+        </ul>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero-section d-flex align-items-center text-white">
+    <div class="container">
+      <div class="row">
+        <div class="col-lg-6">
+          <p class="hero-subtitle">NOUVEAU</p>
+          <h1 class="hero-title">LE TEMPS,C'EST NOTRE AFFAIRE</h1>
+          <a href="#" class="btn  btn-lg mt-3">En savoir plus</a>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- Fin Hero Section -->
+
+  <!-- Marque Section -->
+  <section class="brands-section py-5 text-center">
+    <div class="container">
+      <h2 class="section-title mb-4">Marques populaires</h2>
+
+      <!-- Carousel -->
+      <div id="brandsCarousel" class="carousel slide">
+
+        <div class="carousel-inner">
+
+          <!-- Slide 1 -->
+          <div class="carousel-item active">
+            <div class="row row-cols-2 row-cols-md-3 row-cols-lg-5 g-3">
+              <div class="col">
+                <div class="brand-card p-3">Rolex</div>
+              </div>
+              <div class="col">
+                <div class="brand-card p-3">Breitling</div>
+              </div>
+              <div class="col">
+                <div class="brand-card p-3">Patek Philippe</div>
+              </div>
+              <div class="col">
+                <div class="brand-card p-3">Jaeger-LeCoultre</div>
+              </div>
+              <div class="col">
+                <div class="brand-card p-3">Tudor</div>
+              </div>
+
+              <div class="col">
+                <div class="brand-card p-3">Omega</div>
+              </div>
+              <div class="col">
+                <div class="brand-card p-3">Audemars Piguet</div>
+              </div>
+              <div class="col">
+                <div class="brand-card p-3">TAG Heuer</div>
+              </div>
+              <div class="col">
+                <div class="brand-card p-3">Cartier</div>
+              </div>
+              <div class="col">
+                <div class="brand-card p-3">Seiko</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Slide 2 -->
+          <div class="carousel-item">
+            <div class="row row-cols-2 row-cols-md-3 row-cols-lg-5 g-3">
+              <div class="col">
+                <div class="brand-card p-3">Hamilton</div>
+              </div>
+              <div class="col">
+                <div class="brand-card p-3">Longines</div>
+              </div>
+              <div class="col">
+                <div class="brand-card p-3">Hublot</div>
+              </div>
+              <div class="col">
+                <div class="brand-card p-3">Zenith</div>
+              </div>
+              <div class="col">
+                <div class="brand-card p-3">Breguet</div>
+              </div>
+
+              <div class="col">
+                <div class="brand-card p-3">Panerai</div>
+              </div>
+              <div class="col">
+                <div class="brand-card p-3">IWC</div>
+              </div>
+              <div class="col">
+                <div class="brand-card p-3">Blancpain</div>
+              </div>
+              <div class="col">
+                <div class="brand-card p-3">Chopard</div>
+              </div>
+              <div class="col">
+                <div class="brand-card p-3">Baume & Mercier</div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Indicateurs -->
+        <div class="carousel-indicators position-static mt-4">
+          <button type="button" data-bs-target="#brandsCarousel" data-bs-slide-to="0" class="active"
+            aria-current="true"></button>
+          <button type="button" data-bs-target="#brandsCarousel" data-bs-slide-to="1"></button>
+        </div>
+      </div>
+
+      <!-- Bouton -->
+      <div class="mt-4">
+        <button class="btn btn-outline-dark px-4 py-2 fw-bold">
+          Afficher toutes les marques
+        </button>
+      </div>
+    </div>
+  </section>
+  <!-- Fin Marque Section -->
+
+  <!-- Iconne Section -->
+  <section class="stats">
+    <h2>Première plateforme pour les montres de luxe depuis 2003</h2>
+
+    <div class="stats-container">
+      <div class="stat-card">
+        <img src="https://static.chrono24.com/images/default/illustrations/buyer-rating.svg"></i>
+        <h3>4,7 sur 5 étoiles</h3>
+        <p>parmi 181000 évaluations dans le monde entier.</p>
+      </div>
+
+      <div class="stat-card">
+        <img src="https://static.chrono24.com/images/default/illustrations/love-my-watch.svg"></i>
+        <h3>9 millions</h3>
+        <p>d'amateurs de montres utilisent Chrono24 chaque mois</p>
+      </div>
+
+      <div class="stat-card">
+        <img src="https://static.chrono24.com/images/default/illustrations/love-my-watch.svg"></i>
+        <h3>Plus de 200 000</h3>
+        <p>acheteurs font confiance chaque année à la Protection des Acheteurs</p>
+      </div>
+
+      <div class="stat-card">
+        <img src="https://static.chrono24.com/images/default/illustrations/dealer.svg"></i>
+        <h3>Plus de 25 000</h3>
+        <p>vendeurs de confiance</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Lien Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+
+  <!-- Protection-->
+  <section class="protection">
+    <div class="protection-text">
+      <h2>La Protection des Acheteurs de Chrono24</h2>
+      <ul>
+        <li><i class="fa-solid fa-check"></i> Paiement par tiers de confiance</li>
+        <li><i class="fa-solid fa-check"></i> Promesse d'authenticité</li>
+        <li><i class="fa-solid fa-check"></i> Garantie de remboursement dans le monde entier</li>
+        <li><i class="fa-solid fa-check"></i> Des Directives relatives aux professionnels strictes</li>
+        <li><i class="fa-solid fa-check"></i> Envoi sécurisé</li>
+        <li><i class="fa-solid fa-check"></i> Équipe qualité & sécurité</li>
+      </ul>
+      <a href="#" class="btn">En savoir plus sur la sécurité</a>
+    </div>
+    <div class="protection-img">
+      <img
+        src="https://static.chrono24.com/cdn-cgi/image/f=auto,metadata=none,q=75/images/default/buyer-protection/buyer-protection-teaser/buyer-protection-teaser-lg-2x.jpg"
+        alt="Homme avec ordinateur">
+    </div>
+  </section>
+  <!-- Découvrez chronno -->
+  <section class="discover">
+    <h2>Découvrez Chrono24</h2>
+    <div class="grid">
+      <div class="card">
+        <img
+          src="https://cdn4.chrono24.com/images/heroes/96-ixtrt9mxdqpvd2rt1t0m1hyc-Original.jpg?auto=compress&fit=crop&q=90&w=339&h=210&crop=focalpoint&fp-x=0.0&fp-y=0.0&fp-z=2.5&dpr=1.5"
+          alt="Montre homme">
+        <p>Montres hommes</p>
+      </div>
+      <div class="card">
+        <img
+          src="https://cdn4.chrono24.com/images/heroes/83-qp2w1tge5tfyrj143840xkdo-Original.jpg?auto=compress&fit=crop&q=90&w=339&h=210&crop=focalpoint&fp-x=0.0&fp-y=0.0&fp-z=2.5&dpr=1.5"
+          alt="Montre d'occasion">
+        <p>Montres d'occasion</p>
+      </div>
+      <div class="card">
+        <img
+          src="https://cdn4.chrono24.com/images/heroes/64-z7214pak12tsq53r021wcgq3-Original.jpg?auto=compress&fit=crop&q=90&w=339&h=210&crop=focalpoint&fp-x=0.0&fp-y=0.0&fp-z=2.5&dpr=1.5"
+          alt="Montre de poche">
+        <p>Montres de poche</p>
+      </div>
+      <div class="card">
+        <img
+          src="https://cdn4.chrono24.com/images/heroes/62-op9uc8z9zh50cc303zlhyl5l-Original.jpg?auto=compress&fit=crop&q=90&w=339&h=210&crop=focalpoint&fp-x=0.0&fp-y=0.0&fp-z=2.5&dpr=1.5"
+          alt="Montre femme">
+        <p>Montres femmes</p>
+      </div>
+      <div class="card">
+        <img src="https://images.pexels.com/photos/190819/pexels-photo-190819.jpeg" alt="Montre automatique">
+        <p>Montres automatiques</p>
+      </div>
+      <div class="card">
+        <img src="https://img.chrono24.com/images/uhren/kg9bft21lcrk-ft0nnvbguo7mgw9txs8ek1el-ExtraLarge.jpg"
+          alt="Montre squelette">
+        <p>Montres squelettes</p>
+      </div>
+      <div class="card">
+        <img src="https://images.pexels.com/photos/277319/pexels-photo-277319.jpeg" alt="Montre en or">
+        <p>Montres en or</p>
+      </div>
+      <div class="card">
+        <img src="https://images.pexels.com/photos/277390/pexels-photo-277390.jpeg" alt="Montre phase lune">
+        <p>Montres phase lune</p>
+      </div>
+    </div>
+    <div class="btn-container">
+      <a href="#" class="see-all-btn ">Voir toutes les catégories</a>
+    </div>
+
+  </section>
+  <!-- Modele-->
+  <section class="section models" aria-labelledby="title">
+    <h2>Nos modèles favories</h2>
+    <div class="cards" aria-label="Liste de montres (4 colonnes x 2 rangées)">
+      <article class="card" aria-label="Audemars Piguet Royal Oak">
+        <div class="imgwrap">
+
+          <img src="https://cdn2.chrono24.com/images/topmodels/45-w36w6el32cnbsnxr0smetc2y-Main_2x.png"
+            alt="Audemars Piguet Royal Oak">
+        </div>
+        <div class="brand">Audemars Piguet</div>
+        <div class="model">Royal Oak</div>
+      </article>
+
+      <article class="card" aria-label="Rolex Day-Date">
+        <div class="imgwrap">
+          <img src="https://cdn2.chrono24.com/images/topmodels/1-w70x429knb132x17edf24c63-Main_2x.png"
+            alt="Rolex Day-Date">
+        </div>
+        <div class="brand">Rolex</div>
+        <div class="model">Day-Date</div>
+      </article>
+
+      <article class="card" aria-label="Rolex Day-Date">
+        <div class="imgwrap">
+          <img src="https://cdn2.chrono24.com/images/topmodels/2-y181jdh67kx2lripaucfting-Main_2x.png"
+            alt="Rolex Day-Date">
+        </div>
+        <div class="brand">Breitling</div>
+        <div class="model">Navitimer</div>
+      </article>
+
+      <article class="card" aria-label="Rolex Day-Date">
+        <div class="imgwrap">
+          <img src="https://img.chrono24.com/images/uhren/38932836-fj8w0fgf631ftlv7707delj2-Square420.jpg"
+            alt="Rolex Day-Date">
+        </div>
+        <div class="brand">Panerai</div>
+        <div class="model">Luminor</div>
+      </article>
+
+
+      <article class="card" aria-label="Rolex Day-Date">
+        <div class="imgwrap">
+          <img src="https://cdn2.chrono24.com/images/topmodels/74-984eorvfjxmx240c0i4zlfhx-Main_2x.png"
+            alt="Rolex Day-Date">
+        </div>
+        <div class="brand">Rolex</div>
+        <div class="model">Submariner</div>
+      </article>
+
+      <article class="card" aria-label="Patek Philippe Nautilus">
+        <div class="imgwrap">
+          <img src="https://cdn2.chrono24.com/images/topmodels/2882-vlxchbk7qzcbdzyqi1ymof89-Main_2x.png"
+            alt="Patek Philippe Nautilus">
+        </div>
+        <div class="brand">Patek Philippe</div>
+        <div class="model">Nautilus</div>
+      </article>
+
+      <article class="card" aria-label="Rolex GMT-Master II">
+        <div class="imgwrap">
+          <img src="https://cdn2.chrono24.com/images/topmodels/1170-uuo38gcw9ec86xd69qvulwkx-Main_2x.png"
+            alt="Rolex GMT-Master II">
+        </div>
+        <div class="brand">Rolex</div>
+        <div class="model">Yacht-Master</div>
+      </article>
+
+      <article class="card" aria-label="Rolex GMT-Master II">
+        <div class="imgwrap">
+          <img src="7394-4xww20r6vxow10mmsk8h9jmz-Square420.jpg"
+            alt="Rolex GMT-Master II">
+        </div>
+        <div class="brand">Rolex</div>
+        <div class="model">GMT-Master II</div>
+      </article>
+    </div>
+
+    <div class="lists" aria-hidden="false">
+      <div class="list-col">
+        <ul>
+          <li><strong>Omega</strong> Seamaster</li>
+          <li><strong>Audemars Piguet</strong> Royal Oak Offshore</li>
+          <li><strong>Tudor</strong> Black Bay</li>
+          <li><strong>IWC</strong> Portuguese</li>
+          <li><strong>Omega</strong> Constellation</li>
+          <li><strong>Rolex</strong> Pepsi</li>
+        </ul>
+      </div>
+
+      <div class="list-col">
+        <ul>
+          <li><strong>Breitling</strong> Navitimer</li>
+          <li><strong>TAG Heuer</strong> Carrera</li>
+          <li><strong>Rolex</strong> Yacht-Master</li>
+          <li><strong>Rolex</strong> Explorer II</li>
+          <li><strong>Cartier</strong> Tank</li>
+          <li><strong>Rolex</strong> Hulk</li>
+        </ul>
+      </div>
+
+      <div class="list-col">
+        <ul>
+          <li><strong>Rolex</strong> Oyster Perpetual</li>
+          <li><strong>Panerai</strong> Luminor</li>
+          <li><strong>Patek Philippe</strong> Calatrava</li>
+          <li><strong>IWC</strong> Pilot</li>
+          <li><strong>Rolex</strong> Datejust 41</li>
+          <li><strong>Rolex</strong> Batman</li>
+        </ul>
+      </div>
+
+      <div class="list-col">
+        <ul>
+          <li><strong>Patek</strong> Nautilus</li>
+          <li><strong>Rolex</strong> Submariner</li>
+          <li><strong>Hublot</strong> Big Bang</li>
+          <li><strong>Zenith</strong> El Primero</li>
+          <li><strong>Cartier</strong> Santos</li>
+          <li><strong>Breitling</strong> Superocean</li>
+        </ul>
+      </div>
+
+
+    </div>
+  </section>
+
+  <!-- suite-->
+  <section class="brands-section py-5 text-center">
+    <div class="container">
+      <h2 class="section-title mb-4">ce que des milliers des utilisateurs penses de nous</h2>
+      <div class="container-icon">
+        <span class="icon-star"></span>
+        <p class="paragraphe">
+          <span class="gras">TrustScore : avis "Excellent" avec 4,7 étoiles sur 5</span> <br>
+          <span class="medium">181547 évaluations du monde entier</span>
+        </p>
+      </div>
+
+      <!-- Carousel -->
+      <div id="brandsCarousel" class="carousel slide">
+
+        <div class="carousel-inner">
+
+
+          <!-- Slide 1 -->
+          <div class="carousel-item active">
+            <div class="row row-cols-2 row-cols-md-3 row-cols-lg-3 g-3">
+
+              <div class="col">
+                <div class="brand-card p-3 text-center">
+                  <h5>Rolex</h5>
+                  <p class="quote">La précision du temps est notre signature.</p>
+                  <div class="stars">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-regular fa-star"></i>
+                  </div>
+                </div>
+              </div>
+
+              <div class="col">
+                <div class="brand-card p-3 text-center">
+                  <h5>Breitling</h5>
+                  <p class="quote">Un style affirmé pour les passionnés.</p>
+                  <div class="stars">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-regular fa-star"></i>
+                    <i class="fa-regular fa-star"></i>
+                  </div>
+                </div>
+              </div>
+
+              <div class="col">
+                <div class="brand-card p-3 text-center">
+                  <h5>Patek Philippe</h5>
+                  <p class="quote">L’élégance à travers les générations.</p>
+                  <div class="stars">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                  </div>
+                </div>
+              </div>
+
+
+
+            </div>
+          </div>
+
+          <!-- Slide 2 -->
+          <div class="carousel-item">
+            <div class="row row-cols-2 row-cols-md-3 row-cols-lg-3 g-3">
+
+              <div class="col">
+                <div class="brand-card p-3 text-center">TAG Heuer</div>
+              </div>
+
+              <div class="col">
+                <div class="brand-card p-3 text-center">Seiko</div>
+              </div>
+
+              <div class="col">
+                <div class="brand-card p-3 text-center">Longines</div>
+              </div>
+
+              <div class="col">
+                <div class="brand-card p-3 text-center">IWC</div>
+              </div>
+
+              <div class="col">
+                <div class="brand-card p-3 text-center">Tissot</div>
+              </div>
+
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Indicateurs -->
+        <div class="carousel-indicators position-static mt-4">
+          <button type="button" data-bs-target="#brandsCarousel" data-bs-slide-to="0" class="active"
+            aria-current="true"></button>
+          <button type="button" data-bs-target="#brandsCarousel" data-bs-slide-to="1"></button>
+        </div>
+      </div>
+
+  </section>
+
+  <!-- Mgazinz Chrono section -->
+  <section class="container my-5">
+    <div class="row g-4">
+
+      <!-- Première Card -->
+      <div class="col-md-6">
+        <div class="card ">
+          <img
+            src="https://magazine.chrono24.com/cdn-cgi/image/f=auto,metadata=none,fit=cover,q=65,w=590,h=295,dpr=2.0/2025/07/C63-Sealander-GMT-36mm-1-1.jpeg"
+            class="card-img-top" alt="Image principale 1">
+
+          <div class="card-body text-center">
+
+            <!-- Paragraphe transformé en lien -->
+            <a href="https://magazine.chrono24.com/article-Christopher-Ward" class="card-link">
+              <h3 class="card-title">Une marque, une montre et son histoire : la Christopher Ward Sealander C63 GMT</h3>
+
+              <p class="card-text">
+                Connaissez-vous l’horloger Christopher Ward ? [...] Ainsi, dès le début.
+              </p>
+            </a>
+          </div>
+
+          <!-- Miniatures + Lien -->
+          <div class="d-flex justify-content-center align-items-center gap-3 p-3">
+            <img
+              src="https://magazine.chrono24.com/cdn-cgi/image/f=auto,metadata=none,q=65,w=300/2024/06/shared-image-modified-300x300.png"
+              class="mini-img" alt="Auteur">
+            <a href="#" class="author-link">Mouely Marius</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Deuxième Card -->
+      <div class="col-md-6">
+        <div class="card">
+          <img
+            src="https://magazine.chrono24.com/cdn-cgi/image/f=auto,metadata=none,fit=cover,q=65,w=590,h=295,dpr=2.0/2025/07/i03.jpg"
+            class="card-img-top" alt="Image principale 2">
+
+          <div class="card-body text-center">
+
+            <!-- Paragraphe transformé en lien -->
+            <a href="https://magazine.chrono24.com/article-Rolex-lexique" class="card-link">
+              <h3 class="card-title">Le grand lexique Rolex : tous les termes Rolex expliqués – 3e partie</h3>
+
+              <p class="card-text">
+                Si votre cœur bat pour la marque genevoise [...] nous vous invitons à lire les parties précédentes du
+                lexique.
+              </p>
+            </a>
+          </div>
+
+          <!-- Miniatures + Lien -->
+          <div class="d-flex align-items-center gap-2 p-3">
+            <img
+              src="https://magazine.chrono24.com/cdn-cgi/image/f=auto,metadata=none,q=65,w=300/2025/06/chrono24-magazine-300x300.png"
+              class="mini-img" alt="Auteur">
+            <a href="#" class="author-link">Sebastian Swart</a>
+          </div>
+        </div>
+        
+      </div>
+      <div class="btn-container">
+          <a href="#" class="btn-all">Toutes les catégories</a>
+      </div>
+
+    </div>
+  </section>
+
+
+
+  <!-- Tendances insta -->
+  <section class="discover">
+    <h2>Nouveau sur Instagram : tendances, inspirations et styles</h2>
+    <div class="grid">
+      <div class="card">
+        <img
+          src="https://thfvnext.bing.com/th/id/OIP.z6LDRUsNIKDLtUf2geyh6QHaHa?w=202&h=202&c=7&r=0&o=7&cb=thfvnext&dpr=1.5&pid=1.7&rm=3"
+          alt="Montre homme">
+        <p>Montres hommes</p>
+      </div>
+      <div class="card">
+        <img
+          src="data:image/webp;base64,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"
+          alt="Montre d'occasion">
+        <p>Montres d'occasion</p>
+      </div>
+      <div class="card">
+        <img
+          src="https://www.montres-homme.eu/wp-content/uploads/2023/03/poedagar-montre-bracelet-en-cuir-pour-hommes-nouvelle-mode-top-marque-de-luxe-tanche-lumineux-date-1.jpg"
+          alt="Montre de poche">
+        <p>Montres de poche</p>
+      </div>
+      <div class="card">
+        <img src="https://th.bing.com/th/id/R.7c3bdfe3b13bc86e5c0bb7b0cb417498?rik=idFf0Fli0rO0Gw&pid=ImgRaw&r=0"
+          alt="Montre femme">
+        <p>Montres femmes</p>
+      </div>
+      <div class="card">
+        <img src="https://images.pexels.com/photos/190819/pexels-photo-190819.jpeg" alt="Montre automatique">
+        <p>Montres automatiques</p>
+      </div>
+      <div class="card">
+        <img src="https://media.gqmagazine.fr/photos/627e656c463360da59043f1a/16:9/w_2560%2Cc_limit/Montres_sport.jpg"
+          alt="Montre squelette">
+        <p>Montres squelettes</p>
+      </div>
+      <div class="card">
+        <img
+          src="https://www.bing.com/th/id/OIP.1IvuVDfqoLweNt8hxHGaeAHaHa?w=222&h=211&c=8&rs=1&qlt=90&o=6&cb=thwsc4&dpr=1.5&pid=3.1&rm=2"
+          alt="Montre en or">
+        <p>Montres en or</p>
+      </div>
+      <div class="card">
+        <img src="https://images.pexels.com/photos/277390/pexels-photo-277390.jpeg" alt="Montre phase lune">
+        <p>Montres phase lune</p>
+      </div>
+    </div>
+    <div class="btn-container">
+      <a href="#" class="see-all-btn ">Accéder à Instagram</a>
+    </div>
+
+  </section>
+
+  <!-- Section Vidéos -->
+  <section class="videos-section">
+    <h2 class="section-title">
+      Zoom sur : <span>nos dernières vidéos</span>
+    </h2>
+
+    <div class="videos-grid">
+      <div class="video-card">
+        <iframe width="100%" height="150" src="https://www.youtube.com/embed/HeDzUpl4n2s?si=sY94RqfOZc71Rp4b"
+          title="YouTube video player" frameborder="0"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+          referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        <h3>The Best Watches of 2025 (So Far)</h3>
+        <p>13 juin 2025</p>
+      </div>
+      <div class="video-card">
+        <iframe width="100%" height="150" src="https://www.youtube.com/embed/bk3RhmxE1UA?si=JjxnKlfdOeaNrs8L"
+          title="YouTube video player" frameborder="0"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+          referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        <h3>Chrono24 – Time Is Our Thing</h3>
+        <p>10 juin 2025</p>
+      </div>
+      <div class="video-card">
+        <iframe width="100%" height="150" src="https://www.youtube.com/embed/_4JgO1E1kWI"
+          title="Lessons Learned | Relaunching Our Personal Watch Collections" frameborder="0"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+          referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        <h3>Lessons Learned | Relaunching Our Personal Watch Collections</h3>
+        <p>28 mai 2025</p>
+      </div>
+    </div>
+
+    <div class="btn-wrapper">
+      <a href="#" class="btn-videos">Accéder à Youtube</a>
+    </div>
+  </section>
+
+
+  <!-- Derniers Articles -->
+  <div class="lists" aria-hidden="false">
+    <div class="list-col">
+      <ul>
+        <li><strong>Montres d'occasion</strong><br> Il ne doit pas forcément s'agir d'une montre tout droit sortie de la
+          manufacture. Au contraire, beaucoup de personnes succombent au charme du design des années 1960-70. Ces
+          montres vintage regorgent de pièces de collection et de véritables trésors qui ne demandent qu'à être adoptés.
+          Parmi elles, des pièces très rares et chères, mais également des montres élevées au statut de légende dont le
+          prix peut être négocié à votre avantage.
+
+          La recherche de la montre vintage parfaite fait partie intégrante de l'expérience d'achat et il n'est pas rare
+          que des novices se transforment en de véritables connaisseurs au cours de leurs recherches.</li>
+
+      </ul>
+    </div>
+
+    <div class="list-col">
+      <ul>
+        <li><strong>Montres de luxe</strong> <br> Les montres de luxe fascinent les gens dans le monde entier. Mais
+          qu'est ce qui caractérise une montre de luxe ? Pour certains, il s'agit de pièces conçues dans des matériaux
+          nobles comme l'or ou le platine. Pour d'autres, il s'agit de montres mécaniques arborant des mouvements de
+          manufacture. Et enfin, certains sont d'avis que le luxe au poignet rime forcément avec des noms comme Rolex,
+          Patek Philippe ou encore Breitling.
+
+          Peu importe la motivation, sur Chrono24 vous trouverez les montres de luxe les plus renommées au monde pour
+          tous les budgets. Trouvez et vendez la montre de vos rêves.</li>
+
+      </ul>
+    </div>
+
+    <div class="list-col">
+      <ul>
+        <li><strong>Vendre des montres</strong><br>Sur Chrono24, 9 millions de passionnés partent chaque mois à la
+          recherche de leur prochaine montre - peut-être justement la vôtre ? Créez une annonce gratuitement en
+          seulement quelques étapes et trouvez un acheteur pour votre montre.
+
+          Une fois la vente conclue, le déroulement est très simple. L'acheteur verse la somme correspondant au prix
+          d'achat sur le compte d'un tiers de confiance, puis vous envoyez la montre. Dès que celle-ci est arrivée à
+          destination, la somme - dont nous prélevons une modeste commission de vente - est versée directement sur votre
+          compte.
+
+          Faites de la place dans votre collection ! Vendez votre montre sur Chrono24.</li>
+
+      </ul>
+    </div>
+
+    <div class="list-col">
+      <ul>
+        <li><strong>Acheter une montre</strong><br> Vous avez enfin trouvé la montre de vos rêves sur Chrono24 ? Alors
+          n'hésitez plus et réalisez votre rêve ! Pour acheter cette montre en toute sécurité sur Chrono24, utilisez
+          notre service gratuit de Protection des Acheteurs. Il comprend des prestations de sécurité comme le service de
+          tiers de confiance, sur le compte duquel le paiement s'effectue. Le vendeur expédie ensuite la montre, et nous
+          conservons le montant du prix d'achat sur le compte de notre tiers de confiance pendant 14 jours à compter de
+          la livraison. De cette façon votre argent est gardé en lieu sûr jusqu'à ce que vous vous soyez assuré de la
+          qualité de la montre.</li>
+
+      </ul>
+    </div>
+
+
+  </div>
+
+
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="row">
+        <div class="col-md-3 mb-4">
+          <h5 class="footer-title">CHRONO24 MAGAZINE</h5>
+          <p>
+            Le magazine de référence pour les passionnés de montres de luxe et
+            les collectionneurs.
+          </p>
+        </div>
+        <div class="col-md-3 mb-4">
+          <h5 class="footer-title">CATÉGORIES</h5>
+          <div class="footer-links">
+            <a href="#">Nouveautés</a>
+            <a href="#">Marques</a>
+            <a href="#">Guide d'achat</a>
+            <a href="#">Collections</a>
+            <a href="#">Interviews</a>
+          </div>
+        </div>
+        <div class="col-md-3 mb-4">
+          <h5 class="footer-title">INFORMATIONS</h5>
+          <div class="footer-links">
+            <a href="#">À propos</a>
+            <a href="#">Contact</a>
+            <a href="#">Mentions légales</a>
+            <a href="#">Politique de confidentialité</a>
+          </div>
+        </div>
+        <div class="col-md-3 mb-4">
+          <h5 class="footer-title">SUIVEZ-NOUS</h5>
+          <div class="social-icons">
+            <a href="#"><i class="fab fa-facebook-f"></i></a>
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-twitter"></i></a>
+            <a href="#"><i class="fab fa-youtube"></i></a>
+          </div>
+        </div>
+      </div>
+      <div class="row">
+        <div class="col-12 text-center">
+          <p class="copyright">
+            © 2023 Chrono24 Magazine. Tous droits réservés.
+          </p>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Bootstrap Bundle with Popper -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
